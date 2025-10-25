@@ -1,2 +1,2 @@
-# SAFAL-OBRIC-Android
-SAFAL KSA 2025-26 OMR Scanning mobile application (Android version 8.0 and above) for scanning and upload of pen-paper OMR sheets
+# SAFAL KSA 2025–26 OMR Scanning Mobile Application for Android 8.0 and above
+This mobile application facilitates the efficient scanning and uploading of pen-and-paper OMR sheets.
